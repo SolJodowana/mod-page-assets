@@ -1,0 +1,47 @@
+<h2>About this fork</h2>
+<p><strong>GrimHammer: Arcane Vaults is my own fork of my own mod, <a href="https://www.curseforge.com/minecraft/mc-mods/arcane-storage-network-simple-magic-storage">Arcane Storage Network</a>.</strong> Both projects are published by the same author (SolJodowana). The original is All Rights Reserved and I am its creator and rights holder, so this derivative is made with full permission.</p>
+<p><strong>Original project and credit:</strong> <a href="https://www.curseforge.com/minecraft/mc-mods/arcane-storage-network-simple-magic-storage">Arcane Storage Network - Simple Magic Storage</a> by SolJodowana.</p>
+<p>The fork is made for the <strong>GrimHammer: Old World</strong> modpack: it keeps the storage mechanics of the original and ties the network to the pack's Old World magic.</p>
+
+<h2>How it differs from Arcane Storage Network</h2>
+<table><tbody>
+<tr><th><p>Feature</p></th><th><p>Arcane Storage Network (original)</p></th><th><p>GrimHammer: Arcane Vaults (this fork)</p></th></tr>
+<tr><td><p>Purpose</p></td><td><p>General storage mod</p></td><td><p>Storage system of the GrimHammer modpack</p></td></tr>
+<tr><td><p>Network kinds</p></td><td><p>One</p></td><td><p>Three: arcane (Core Pylon), runic (new Runic Core) and warp (new Warp Core)</p></td></tr>
+<tr><td><p>Looks</p></td><td><p>Study, Scriptorium, Workshop</p></td><td><p>New textures and window styles: Imperial and Elven (arcane), Dwarven (runic), Chaos (warp)</p></td></tr>
+<tr><td><p>Morrslieb nights</p></td><td><p>None</p></td><td><p>Disturb arcane networks and make warp networks more costly</p></td></tr>
+<tr><td><p>Price of access</p></td><td><p>None</p></td><td><p>Arcane networks add Instability from afar; warp networks add Corruption</p></td></tr>
+<tr><td><p>Modpack hook</p></td><td><p>None</p></td><td><p>A cancellable event before a network opens, for modpack scripts</p></td></tr>
+<tr><td><p>Required mods</p></td><td><p>None</p></td><td><p><a href="https://www.curseforge.com/minecraft/mc-mods/grimhammer-core-gauges">GrimHammer: Core Gauges</a></p></td></tr>
+<tr><td><p>Versions</p></td><td><p>1.21.1 and 26.1.2</p></td><td><p>1.21.1 NeoForge only</p></td></tr>
+<tr><td><p>Mod id</p></td><td><p><code>arcane_storage_network</code></p></td><td><p><code>gh_storage</code></p></td></tr>
+</tbody></table>
+
+<h2>What it does</h2>
+<p>A wireless storage network: a core finds your chests, and one Interface window searches, sorts, crafts and brews from all of them. No cables, and items stay in your real chests.</p>
+<table><tbody>
+<tr><th><p>Network</p></th><th><p>Core</p></th><th><p>Storage area</p></th><th><p>Cost of use</p></th><th><p>Morrslieb night</p></th></tr>
+<tr><td><p>Arcane</p></td><td><p>Core Pylon</p></td><td><p>Normal</p></td><td><p>Instability: 10 when opened with the Focus, 25 from another dimension</p></td><td><p>No access with the Focus or from another dimension. A local Interface still works.</p></td></tr>
+<tr><td><p>Runic</p></td><td><p>Runic Core</p></td><td><p>Smaller (x0.75)</p></td><td><p>None</p></td><td><p>No effect</p></td></tr>
+<tr><td><p>Warp</p></td><td><p>Warp Core</p></td><td><p>Larger (x1.5), Remote Attunement and Dimensional Anchor built in</p></td><td><p>Corruption on every opening: 2 local, 5 remote, 10 from another dimension</p></td><td><p>Works, at double Corruption</p></td></tr>
+</tbody></table>
+<p>The numbers are defaults and can be changed in the config.</p>
+
+<h2>Recipes of the new cores</h2>
+<table><tbody>
+<tr><th><p>Core</p></th><th><p>Ingredients</p></th></tr>
+<tr><td><p>Runic Core</p></td><td><p>1 Core Pylon, 4 gold ingots, 4 chiseled deepslate</p></td></tr>
+<tr><td><p>Warp Core</p></td><td><p>1 Core Pylon, 4 items of the tag <code>gh_storage:warpstone</code>, 4 obsidian</p></td></tr>
+</tbody></table>
+
+<h2>Requirements and notes</h2>
+<ul>
+<li><p>Minecraft 1.21.1, NeoForge 21.1, Java 21, on client and server.</p></li>
+<li><p><strong><a href="https://www.curseforge.com/minecraft/mc-mods/grimhammer-core-gauges">GrimHammer: Core Gauges</a></strong> is required: it stores the Instability and Corruption meters.</p></li>
+<li><p>The meters and the Morrslieb night come from the GrimHammer modpack's data and scripts. Without them the networks work and these costs are not applied.</p></li>
+<li><p>The Warp Core recipe uses the item tag <code>gh_storage:warpstone</code>, which is empty in the mod. The modpack (or a datapack) fills it.</p></li>
+</ul>
+
+<h2>License</h2>
+<p>All Rights Reserved, the same author as the original. This is an unofficial fan project, not affiliated with or endorsed by Games Workshop.</p>
+<p>Questions: <a href="https://tally.so/r/GepONO">https://tally.so/r/GepONO</a></p>

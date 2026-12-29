@@ -1,0 +1,143 @@
+<p><a href="https://discord.gg/6tmeTfTkVd" target="_blank" rel="nofollow"><img src="https://raw.githubusercontent.com/SolJodowana/mod-page-assets/main/arcane-framework/v2/discord.webp" alt="Join our Discord"></a></p>
+<p><a href="https://ko-fi.com/soljodowana" target="_blank" rel="nofollow"><img src="https://raw.githubusercontent.com/SolJodowana/mod-page-assets/main/arcane-framework/v2/kofi.webp" alt="Support me on Ko-fi"></a></p>
+<p><a href="https://tally.so/r/GepONO" target="_blank" rel="nofollow"><img src="https://raw.githubusercontent.com/SolJodowana/mod-page-assets/main/arcane-framework/v2/qa.webp" alt="Q&amp;A - ask a question here"></a></p>
+<p style="text-align:center"><strong>Questions or ideas? Ask here:</strong> <a href="https://tally.so/r/GepONO" target="_blank" rel="nofollow">https://tally.so/r/GepONO</a></p>
+<p><img src="https://raw.githubusercontent.com/SolJodowana/mod-page-assets/main/arcane-framework/v3/title.webp" alt="Tomekeeper's Shelf: the Tome Shelf and book reader"></p>
+<p><strong>Tomekeeper's Shelf</strong> (formerly <strong>Arcane Framework</strong>) puts the guide books of your pack on one screen, the <strong>Tome Shelf</strong>. It is also the library of the <em>Almanac</em> mods. One file for <strong>NeoForge 1.21.1</strong> and <strong>Forge 1.20.1</strong>.</p>
+<p><img src="https://raw.githubusercontent.com/SolJodowana/mod-page-assets/main/arcane-framework/v3/h-new-011.webp" alt="New in 0.0.11"></p>
+<ul>
+<li><strong>A new name:</strong> Arcane Framework is now Tomekeeper's Shelf, and the Codex Hub is the Tome Shelf. Same mod and mod id, nothing to change in your pack.</li>
+<li><strong>More books on the Shelf:</strong> Modonomicon books, the Immersive Engineering manual, the Tinkers' Construct books (1.20.1) and Malum's encyclopedia.</li>
+<li><strong>Pack catalogue:</strong> pack authors can hide, rename and reorder books and add web links.</li>
+</ul>
+<p><img src="https://raw.githubusercontent.com/SolJodowana/mod-page-assets/main/arcane-framework/v3/h-new-010.webp" alt="New in 0.0.10"></p>
+<p><strong>Ledger</strong> is a second look beside the Journal: a larger, lighter window with the pages listed on the left. Pick it in <em>Settings &gt; Shelf &gt; Look</em>. The Journal stays the default.</p>
+<p><img src="https://raw.githubusercontent.com/SolJodowana/mod-page-assets/main/arcane-framework/v3/shot-looks.webp" alt="Choosing between the Journal and Ledger looks"></p>
+<p><img src="https://raw.githubusercontent.com/SolJodowana/mod-page-assets/main/arcane-framework/v2/h-what.webp" alt="What It Adds"></p>
+<ul>
+<li><strong>Tome Shelf:</strong> one catalogue of the guide books you have. Open it with <code>P</code> <em>(rebindable)</em>.</li>
+<li><strong>Codex Engine:</strong> a two-page reader with contents, search, page links and saved reading position.</li>
+<li><strong>Other guide books:</strong> <a href="https://www.curseforge.com/minecraft/mc-mods/patchouli" target="_blank" rel="nofollow">Patchouli</a>, <a href="https://www.curseforge.com/minecraft/mc-mods/guideme" target="_blank" rel="nofollow">GuideME</a>, <a href="https://www.curseforge.com/minecraft/mc-mods/modopedia" target="_blank" rel="nofollow">Modopedia</a> <em>(1.21.1)</em>, the Ars Nouveau guide <em>(1.21.1)</em>, Modonomicon, Immersive Engineering, Tinkers' Construct <em>(1.20.1)</em> and Malum open in their own screens. All of these mods are optional.</li>
+</ul>
+<p><img src="https://raw.githubusercontent.com/SolJodowana/mod-page-assets/main/arcane-framework/v3/shot-hub.webp" alt="The Tome Shelf in the Journal look"></p>
+<p><img src="https://raw.githubusercontent.com/SolJodowana/mod-page-assets/main/arcane-framework/v2/motion.webp" alt="Books lifting and opening under the cursor"></p>
+<p><img src="https://raw.githubusercontent.com/SolJodowana/mod-page-assets/main/arcane-framework/v2/shot-reader.webp" alt="The book reader"></p>
+<p><img src="https://raw.githubusercontent.com/SolJodowana/mod-page-assets/main/arcane-framework/v2/h-visuals.webp" alt="Looks and Comfort"></p>
+<ul>
+<li><strong>Nine themes</strong>, with Journal as the default.</li>
+<li><strong>Grid or shelves</strong>, window size, reader text size, high-contrast text and reduced motion.</li>
+<li><strong>Your own order:</strong> hide books, sort them and press <code>F</code> to star one.</li>
+</ul>
+<p><img src="https://raw.githubusercontent.com/SolJodowana/mod-page-assets/main/arcane-framework/v3/shot-themes.webp" alt="The nine themes"></p>
+<p><img src="https://raw.githubusercontent.com/SolJodowana/mod-page-assets/main/arcane-framework/v3/h-packs.webp" alt="For Pack Authors"></p>
+<p>Create <code>config/arcane_framework-books.json</code> and ship it in your pack's config folder. With advanced tooltips on (F3+H) the Tome Shelf shows the key of each tile.</p>
+<pre><code>{
+  "books": [
+    { "id": "patchouli:botania:lexicon", "title": "Botania Lexicon", "order": 10 },
+    { "id": "guideme:ae2:guide", "hidden": true },
+    { "id": "pack:mypack:wiki", "title": "Pack Wiki", "url": "https://example.com/wiki" }
+  ]
+}</code></pre>
+<p><img src="https://raw.githubusercontent.com/SolJodowana/mod-page-assets/main/arcane-framework/v2/h-good.webp" alt="Good to Know"></p>
+<ul>
+<li>No items, blocks, mobs or recipes. It changes nothing in your world.</li>
+<li>No other mod is required.</li>
+<li>Safe to update: your settings are kept. Safe to remove once no installed mod depends on it.</li>
+<li>Modonomicon, Immersive Engineering, Tinkers' Construct and Malum support uses their internals, so a tile can turn grey after their update until this mod updates too.</li>
+</ul>
+<p><img src="https://raw.githubusercontent.com/SolJodowana/mod-page-assets/main/arcane-framework/v2/h-requirements.webp" alt="Requirements and Mod Compatibility"></p>
+<table>
+<thead>
+<tr><th>Minecraft</th><th>Loader</th><th>Minimum loader</th><th>Java</th></tr>
+</thead>
+<tbody>
+<tr><td>1.21.1</td><td>NeoForge</td><td>21.1.250+</td><td>21</td></tr>
+<tr><td>1.20.1</td><td>Forge</td><td>47.4.10+</td><td>17</td></tr>
+</tbody>
+</table>
+<p>Updating by hand? Delete older <code>arcane_framework</code> jars from <code>mods</code> first.</p>
+<h3>Mods that use this library</h3>
+<p>Minimum versions of this mod, as each mod's NeoForge 1.21.1 build states them. Optional means the mod also works without it.</p>
+<table>
+<thead>
+<tr>
+<th>Mod</th>
+<th>Needs this library</th>
+<th>Used for</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a target="_blank" href="https://www.curseforge.com/minecraft/mc-mods/spells-atlas" rel="nofollow"><strong>Spell's Atlas</strong></a></td>
+<td>Required (0.0.10+)</td>
+<td>Atlas book, unified settings hub</td>
+</tr>
+<tr>
+<td><a target="_blank" href="https://www.curseforge.com/minecraft/mc-mods/tempest-almanac-irons-spells-n-spellbooks" rel="nofollow"><strong>Tempest Almanac</strong></a></td>
+<td>Required (0.0.8+)</td>
+<td>Almanac book</td>
+</tr>
+<tr>
+<td><a target="_blank" href="https://www.curseforge.com/minecraft/mc-mods/artificiers-almanac" rel="nofollow"><strong>Artificer's Almanac</strong></a></td>
+<td>Required (0.0.8+)</td>
+<td>Almanac book</td>
+</tr>
+<tr>
+<td><a target="_blank" href="https://www.curseforge.com/minecraft/mc-mods/bookbinders-almanac" rel="nofollow"><strong>Bookbinder's Almanac</strong></a></td>
+<td>Required (0.0.8+)</td>
+<td>Almanac book</td>
+</tr>
+<tr>
+<td><a target="_blank" href="https://www.curseforge.com/minecraft/mc-mods/bestiary-almanac" rel="nofollow"><strong>Bestiary Almanac</strong></a></td>
+<td>Required (0.0.4+)</td>
+<td>Bestiary book</td>
+</tr>
+<tr>
+<td><a target="_blank" href="https://www.curseforge.com/minecraft/mc-mods/familiars-almanac" rel="nofollow"><strong>Familiar's Almanac</strong></a></td>
+<td>Required (0.0.8+)</td>
+<td>Familiar's book</td>
+</tr>
+<tr>
+<td><a target="_blank" href="https://www.curseforge.com/minecraft/mc-mods/spellfarers-journal" rel="nofollow"><strong>Spellfarer's Journal</strong></a></td>
+<td>Required (0.0.4+)</td>
+<td>Journal entry in the Tome Shelf</td>
+</tr>
+<tr>
+<td><a target="_blank" href="https://www.curseforge.com/minecraft/mc-mods/umbral-echoes-irons-spells-n-spellbooks" rel="nofollow"><strong>Umbral Echoes</strong></a></td>
+<td>Optional (0.0.3+)</td>
+<td>Tome Shelf book and theme</td>
+</tr>
+<tr>
+<td><a target="_blank" href="https://www.curseforge.com/minecraft/mc-mods/colossi" rel="nofollow"><strong>Colossi</strong></a></td>
+<td>Optional (0.0.3+)</td>
+<td>Tome Shelf book and theme</td>
+</tr>
+<tr>
+<td><a target="_blank" href="https://www.curseforge.com/minecraft/mc-mods/irons-pockets-quick-scribe-loadouts-irons-spells-n" rel="nofollow"><strong>Iron’s Pockets</strong></a></td>
+<td>Optional (0.0.3+)</td>
+<td>Tome Shelf integration</td>
+</tr>
+<tr>
+<td><a target="_blank" href="https://www.curseforge.com/minecraft/mc-mods/scrollkeepers-sachel-irons-spells-n-spellbooks" rel="nofollow"><strong>Scrollkeeper's Satchel</strong></a></td>
+<td>Optional (0.0.1+)</td>
+<td>Tome Shelf integration</td>
+</tr>
+</tbody>
+</table>
+<p><img src="https://raw.githubusercontent.com/SolJodowana/mod-page-assets/main/arcane-framework/v2/h-authors.webp" alt="For Mod Authors"></p>
+<ul>
+<li>Register a book with <code>RegisterNativeBooksEvent</code>, build its pages with <code>BookContent</code>, or add external books with <code>RegisterBookProvidersEvent</code>.</li>
+<li>Read the player's theme with <code>GuiThemes.current()</code> so your screens match it.</li>
+<li>The mod id and the public API did not change with the new name.</li>
+</ul>
+<p><img src="https://raw.githubusercontent.com/SolJodowana/mod-page-assets/main/arcane-framework/v2/h-notes.webp" alt="Feedback, Notes and Permissions"></p>
+<ul>
+<li><strong>Feedback:</strong> leave a comment below or open an issue on <a href="https://github.com/SolJodowana/mods-issues-and-suggestions/issues" target="_blank" rel="nofollow">GitHub</a>.</li>
+<li><strong>AI Disclosure:</strong> Created with the assistance of AI tools.</li>
+<li><strong>Modpacks:</strong> free to include in any modpack hosted on CurseForge or Modrinth.</li>
+</ul>
+<p><img src="https://raw.githubusercontent.com/SolJodowana/mod-page-assets/main/arcane-framework/v2/h-more.webp" alt="The Almanac series"></p>
+<p><a href="https://www.curseforge.com/minecraft/mc-mods/spells-atlas" target="_blank" rel="nofollow"><img src="https://raw.githubusercontent.com/SolJodowana/mod-page-assets/main/arcane-framework/v2/tile-spell.webp" alt="Spell&#x27;s Atlas"></a> <a href="https://www.curseforge.com/minecraft/mc-mods/tempest-almanac-irons-spells-n-spellbooks" target="_blank" rel="nofollow"><img src="https://raw.githubusercontent.com/SolJodowana/mod-page-assets/main/arcane-framework/v2/tile-tempest.webp" alt="Tempest Almanac"></a></p>
+<p><a href="https://www.curseforge.com/minecraft/mc-mods/artificiers-almanac" target="_blank" rel="nofollow"><img src="https://raw.githubusercontent.com/SolJodowana/mod-page-assets/main/arcane-framework/v2/tile-artificer.webp" alt="Artificer&#x27;s Almanac"></a> <a href="https://www.curseforge.com/minecraft/mc-mods/bookbinders-almanac" target="_blank" rel="nofollow"><img src="https://raw.githubusercontent.com/SolJodowana/mod-page-assets/main/arcane-framework/v2/tile-bookbinder.webp" alt="Bookbinder&#x27;s Almanac"></a></p>
+<p><a href="https://www.curseforge.com/minecraft/mc-mods/bestiary-almanac" target="_blank" rel="nofollow"><img src="https://raw.githubusercontent.com/SolJodowana/mod-page-assets/main/arcane-framework/v2/tile-bestiary.webp" alt="Bestiary Almanac"></a> <a href="https://www.curseforge.com/minecraft/mc-mods/familiars-almanac" target="_blank" rel="nofollow"><img src="https://raw.githubusercontent.com/SolJodowana/mod-page-assets/main/arcane-framework/v2/tile-familiar.webp" alt="Familiar&#x27;s Almanac"></a></p>
+<p><img src="https://raw.githubusercontent.com/SolJodowana/mod-page-assets/main/arcane-framework/v2/divider.webp" alt=""></p>
